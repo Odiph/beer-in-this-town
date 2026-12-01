@@ -1,4 +1,4 @@
-httpx[http2]==0.28.1
+httpx[http2]==0.29.0
 beautifulsoup4==4.15.0
-lxml==6.1.2
-playwright==1.62.0
+lxml==6.2.0
+playwright==1.65.2
